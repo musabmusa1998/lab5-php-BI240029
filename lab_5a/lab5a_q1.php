@@ -8,9 +8,9 @@
 </head>
 <body>
 <?php
-$name   = "Musa";
+$name   = "MUSAB ALI MOHAMED MUSA";
 $matric = "BI240029";
-$course = "Bachelor of Computer Science (FSKTM, UTHM)";
+$course = "Information Security (BIS), FSKTM, UTHM";
 $year   = "2";
 $address = "Universiti Tun Hussein Onn Malaysia, 86400 Parit Raja, Batu Pahat, Johor";
 ?>
