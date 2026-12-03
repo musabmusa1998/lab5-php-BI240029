@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+table, th, td { border: 1px solid #444; border-collapse: collapse; padding: 6px 12px; }
+th { background: #f0f0f0; }
+input, select { margin: 3px 0; padding: 4px; }
